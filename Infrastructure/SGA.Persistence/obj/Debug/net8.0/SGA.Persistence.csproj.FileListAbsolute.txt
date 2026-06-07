@@ -1,0 +1,11 @@
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Persistence\bin\Debug\net8.0\SGA.Persistence.deps.json
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Persistence\bin\Debug\net8.0\SGA.Persistence.dll
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Persistence\bin\Debug\net8.0\SGA.Persistence.pdb
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Persistence\obj\Debug\net8.0\SGA.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Persistence\obj\Debug\net8.0\SGA.Persistence.AssemblyInfoInputs.cache
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Persistence\obj\Debug\net8.0\SGA.Persistence.AssemblyInfo.cs
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Persistence\obj\Debug\net8.0\SGA.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Persistence\obj\Debug\net8.0\SGA.Persistence.dll
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Persistence\obj\Debug\net8.0\refint\SGA.Persistence.dll
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Persistence\obj\Debug\net8.0\SGA.Persistence.pdb
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Persistence\obj\Debug\net8.0\ref\SGA.Persistence.dll

@@ -1,0 +1,11 @@
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\IOC\SG.IOC\bin\Debug\net8.0\SG.IOC.deps.json
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\IOC\SG.IOC\bin\Debug\net8.0\SG.IOC.dll
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\IOC\SG.IOC\bin\Debug\net8.0\SG.IOC.pdb
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\IOC\SG.IOC\obj\Debug\net8.0\SG.IOC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\IOC\SG.IOC\obj\Debug\net8.0\SG.IOC.AssemblyInfoInputs.cache
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\IOC\SG.IOC\obj\Debug\net8.0\SG.IOC.AssemblyInfo.cs
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\IOC\SG.IOC\obj\Debug\net8.0\SG.IOC.csproj.CoreCompileInputs.cache
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\IOC\SG.IOC\obj\Debug\net8.0\SG.IOC.dll
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\IOC\SG.IOC\obj\Debug\net8.0\refint\SG.IOC.dll
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\IOC\SG.IOC\obj\Debug\net8.0\SG.IOC.pdb
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\IOC\SG.IOC\obj\Debug\net8.0\ref\SG.IOC.dll

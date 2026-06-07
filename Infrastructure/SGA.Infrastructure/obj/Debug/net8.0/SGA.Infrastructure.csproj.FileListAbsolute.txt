@@ -1,0 +1,11 @@
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Infrastructure\bin\Debug\net8.0\SGA.Infrastructure.deps.json
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Infrastructure\bin\Debug\net8.0\SGA.Infrastructure.dll
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Infrastructure\bin\Debug\net8.0\SGA.Infrastructure.pdb
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Infrastructure\obj\Debug\net8.0\SGA.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Infrastructure\obj\Debug\net8.0\SGA.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Infrastructure\obj\Debug\net8.0\SGA.Infrastructure.AssemblyInfo.cs
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Infrastructure\obj\Debug\net8.0\SGA.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Infrastructure\obj\Debug\net8.0\SGA.Infrastructure.dll
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Infrastructure\obj\Debug\net8.0\refint\SGA.Infrastructure.dll
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Infrastructure\obj\Debug\net8.0\SGA.Infrastructure.pdb
+C:\Users\CYBORG\OneDrive\Documents\DevOneDrive\ITLA\P2\SGA\Infrastructure\SGA.Infrastructure\obj\Debug\net8.0\ref\SGA.Infrastructure.dll
